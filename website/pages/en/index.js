@@ -323,6 +323,14 @@ const CollectiveSection = props => (
             <img src={imgUrl("buyfans.png")} style={{ width: 45 }} />
             <span>Buy.Fans</span>
           </a>
+          <a href="https://www.instant-famous.com/" target="_blank" rel="sponsored">
+            <img src={imgUrl("instant-famous.png")} style={{ width: 45, height: 45 }} />
+            <span>Instant Famous</span>
+          </a>
+          <a href="https://likewave.io/buy-instagram-views" target="_blank" rel="sponsored">
+            <img src={imgUrl("likewave.png")} style={{ width: 60, height: 60 }} />
+            <span>Likewave.io</span>
+          </a>
         </div>
         <div className="tiles">
           <a
