@@ -285,32 +285,16 @@ const CollectiveSection = props => (
             <img src={imgUrl("c19.png")} style={{ width: 40 }} />
             <span>C19</span>
           </a>
-          <a href="https://novecasino.net/" target="_blank" rel="sponsored">
-            <img src={imgUrl("nove_casino.svg")} style={{ width: 70 }} />
-            <span>Nove Casino</span>
+          <a href="https://www.jbo88b.com/vn/" target="_blank" rel="sponsored">
+            <img src={imgUrl("jbo-vietnam.png")} style={{ width: 80, height: 28 }} />
+            <span>JBO Vietnam</span>
           </a>
-          <a href="https://www.fbpostlikes.com/" target="_blank" rel="sponsored">
-            <img src={imgUrl("fbpostlikes.webp")} style={{ width: 90 }} />
-            <span>FBPostLikes</span>
+          <a href="https://opencollective.com/jbo-thailand" target="_blank" rel="sponsored">
+            <img src={imgUrl("jbo-thailand.png")} style={{ width: 80 }} />
+            <span>JBO Thailand</span>
           </a>
         </div>
         <div className="tiles">
-          <a
-            href="https://www.socialfollowers.uk/buy-tiktok-followers/"
-            target="_blank"
-            rel="sponsored"
-          >
-            <img src={imgUrl("social_followers.png")} style={{ width: 60 }} />
-            <span>Social Followers</span>
-          </a>
-          <a href="https://twicsy.com/buy-instagram-followers" target="_blank" rel="sponsored">
-            <img src={imgUrl("twicsy.svg")} style={{ width: 100 }} />
-            <span>Twicsy</span>
-          </a>
-          <a href="https://buzzoid.com/buy-instagram-followers/" target="_blank" rel="sponsored">
-            <img src={imgUrl("buzzoid.svg")} style={{ width: 90 }} />
-            <span>Buzzoid</span>
-          </a>
           <a href="https://views4you.com/" target="_blank" rel="sponsored">
             <img src={imgUrl("v4u.png")} style={{ width: 80 }} />
             <span>Views4You</span>
@@ -330,40 +314,6 @@ const CollectiveSection = props => (
           <a href="https://likewave.io/buy-instagram-views" target="_blank" rel="sponsored">
             <img src={imgUrl("likewave.png")} style={{ width: 60, height: 60 }} />
             <span>Likewave.io</span>
-          </a>
-        </div>
-        <div className="tiles">
-          <a
-            href="https://www.reddit.com/r/YouTubeCamp/comments/1pwtija/whats_the_best_site_to_buy_youtube_subscribers/"
-            target="_blank"
-            rel="sponsored"
-          >
-            <img src={imgUrl("buying-youtube-subscribers.png")} style={{ width: 45, height: 45 }} />
-            <span>Buying Youtube Subscribers</span>
-          </a>
-          <a href="https://www.jazzonline.gr/" target="_blank" rel="sponsored">
-            <img src={imgUrl("jazzonline.webp")} style={{ width: 98, height: 28 }} />
-            <span>τα καλυτερα</span>
-          </a>
-          <a href="https://onlinecasinosgr.com/" target="_blank" rel="sponsored">
-            <img src={imgUrl("online-casinos-gr.webp")} style={{ width: 99, height: 28 }} />
-            <span>Online καζίνο ελληνικά</span>
-          </a>
-          <a href="https://www.jbo88b.com/vn/" target="_blank" rel="sponsored">
-            <img src={imgUrl("jbo-vietnam.png")} style={{ width: 80, height: 28 }} />
-            <span>JBO Vietnam</span>
-          </a>
-          <a
-            href="https://www.reddit.com/r/SmartBuying/comments/1tyj4cx/where_can_i_buy_linkedin_followers_likes_and/"
-            target="_blank"
-            rel="sponsored"
-          >
-            <img src={imgUrl("buy-linkedin-followers.png")} style={{ width: 45, height: 45 }} />
-            <span>Buy LinkedIn Followers</span>
-          </a>
-          <a href="https://www.liceodiazce.it/" target="_blank" rel="sponsored">
-            <img src={imgUrl("casino-non-aams.webp")} style={{ width: 68, height: 28 }} />
-            <span>casino non aams</span>
           </a>
         </div>
         <h3 className="title">Members 💪</h3>
